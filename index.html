@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ID Jewelry — Luxury Jewelry Brand</title>
+  <meta name="description" content="Premium luxury jewelry. Minimal dark aesthetic with gold accents." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- =========================
+       HEADER
+  ========================== -->
+  <header class="header" id="home">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="ID Jewelry Home">
+        <span class="logo__mark">ID</span> <span class="logo__text">Jewelry</span>
+      </a>
+
+      <!-- Burger (CSS + checkbox) -->
+      <input type="checkbox" id="nav-toggle" class="nav__toggle" aria-label="Open menu" />
+      <label for="nav-toggle" class="burger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home" class="nav__link">Home</a>
+        <a href="#catalog" class="nav__link">Catalog</a>
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#pricing" class="nav__link">Prices</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#contacts" class="nav__link nav__link--cta">Contacts</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================
+       HERO SECTION (VIDEO)
+  ========================== -->
+  <section class="hero" aria-label="Luxury hero section">
+    <video class="hero__video" autoplay muted loop playsinline>
+      <!-- локальний mp4 -->
+      <source src="video/hero.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Overlay для затемнення -->
+    <div class="hero__overlay"></div>
+
+    <div class="container hero__content">
+      <p class="hero__eyebrow">Premium • Handcrafted • Timeless</p>
+      <h1 class="hero__title">Reveal the Luxury</h1>
+      <p class="hero__subtitle">
+        Minimalist jewelry crafted for those who prefer quiet confidence — with a golden signature.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#catalog" class="btn btn--gold">Explore Collection</a>
+        <a href="#pricing" class="btn btn--ghost">View Pricing</a>
+      </div>
+
+      <!-- декоративна лінія -->
+      <div class="hero__line" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <main>
+    <!-- =========================
+         CATALOG / PRODUCTS
+    ========================== -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Catalog</h2>
+          <p class="section__desc">
+            Selected essentials, built with premium materials and a luxury dark aesthetic.
+          </p>
+        </div>
+
+        <div class="cards">
+          <!-- Card 1 -->
+          <article class="card">
+            <div class="card__media">
+              <img src="images/ring.jpg" alt="Luxury Rings" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Rings</h3>
+              <p class="card__text">Iconic silhouettes with a refined gold finish.</p>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card">
+            <div class="card__media">
+              <img src="images/earrings.jpg" alt="Luxury Earrings" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Earrings</h3>
+              <p class="card__text">Minimal sparkle, maximum presence.</p>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card">
+            <div class="card__media">
+              <img src="images/bracelet.jpg" alt="Luxury Bracelets" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Bracelets</h3>
+              <p class="card__text">Clean lines crafted for everyday luxury.</p>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="card">
+            <div class="card__media">
+              <img src="images/collection.jpg" alt="Luxury Collections" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Collections</h3>
+              <p class="card__text">Curated sets for signature statements.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- декоративний акцент -->
+        <div class="accent-bar" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- =========================
+         ABOUT US
+    ========================== -->
+    <section class="section section--alt" id="about">
+      <div class="container about">
+        <div class="about__text">
+          <h2 class="section__title">About ID Jewelry</h2>
+          <p class="section__desc">
+            ID Jewelry is a premium brand focused on minimalist forms, precious materials,
+            and handcrafted finishing. Our design language is dark, confident, and timeless.
+          </p>
+
+          <ul class="list">
+            <li class="list__item">Ethically sourced materials and responsible production</li>
+            <li class="list__item">Precision polishing and premium finishing standards</li>
+            <li class="list__item">Luxury packaging included with every order</li>
+            <li class="list__item">Personalized engraving available</li>
+          </ul>
+
+          <div class="about__decor" aria-hidden="true">
+            <span class="dot"></span>
+            <span class="dot dot--gold"></span>
+            <span class="line"></span>
+          </div>
+        </div>
+
+        <div class="about__panel">
+          <div class="about__stat">
+            <p class="about__num">10+</p>
+            <p class="about__label">Years of craft</p>
+          </div>
+          <div class="about__stat">
+            <p class="about__num">24h</p>
+            <p class="about__label">Detail control</p>
+          </div>
+          <div class="about__stat">
+            <p class="about__num">100%</p>
+            <p class="about__label">Premium finish</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SERVICES
+    ========================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Services</h2>
+          <p class="section__desc">A complete premium experience from first sketch to final shine.</p>
+        </div>
+
+        <div class="services">
+          <article class="service">
+            <h3 class="service__title">Custom Design</h3>
+            <p class="service__text">Create a unique piece based on your concept and style.</p>
+          </article>
+
+          <article class="service">
+            <h3 class="service__title">Engraving</h3>
+            <p class="service__text">Discreet personalization — initials, dates, symbols.</p>
+          </article>
+
+          <article class="service">
+            <h3 class="service__title">Restoration</h3>
+            <p class="service__text">Bring back the brilliance: cleaning, polishing, stone check.</p>
+          </article>
+
+          <article class="service">
+            <h3 class="service__title">Sizing & Fit</h3>
+            <p class="service__text">Precision resizing to ensure perfect comfort.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         PRICING (обов’язково)
+    ========================== -->
+    <section class="section section--alt" id="pricing">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Pricing</h2>
+          <p class="section__desc">Choose a plan that matches your level of personalization.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="price-card">
+            <header class="price-card__head">
+              <h3 class="price-card__title">Essential</h3>
+              <p class="price-card__price">$490</p>
+              <p class="price-card__hint">For elegant minimal pieces</p>
+            </header>
+
+            <ul class="price-card__list">
+              <li>Material consultation</li>
+              <li>1 design concept</li>
+              <li>Standard finishing</li>
+              <li>Luxury packaging</li>
+            </ul>
+
+            <a href="#contacts" class="btn btn--ghost btn--full">Select Essential</a>
+          </article>
+
+          <article class="price-card price-card--featured">
+            <header class="price-card__head">
+              <h3 class="price-card__title">Signature</h3>
+              <p class="price-card__price">$990</p>
+              <p class="price-card__hint">Our most popular choice</p>
+            </header>
+
+            <ul class="price-card__list">
+              <li>Material + stone selection</li>
+              <li>2–3 design iterations</li>
+              <li>Premium finishing</li>
+              <li>Engraving included</li>
+            </ul>
+
+            <a href="#contacts" class="btn btn--gold btn--full">Select Signature</a>
+          </article>
+
+          <article class="price-card">
+            <header class="price-card__head">
+              <h3 class="price-card__title">Bespoke</h3>
+              <p class="price-card__price">$1990</p>
+              <p class="price-card__hint">High jewelry experience</p>
+            </header>
+
+            <ul class="price-card__list">
+              <li>Full custom design journey</li>
+              <li>Unlimited refinements</li>
+              <li>Master-level finishing</li>
+              <li>Private delivery option</li>
+            </ul>
+
+            <a href="#contacts" class="btn btn--ghost btn--full">Select Bespoke</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         MULTIMEDIA (background images, object-fit)
+    ========================== -->
+    <section class="multimedia" aria-label="Multimedia showcase">
+      <div class="multimedia__bg" role="img" aria-label="Luxury texture background"></div>
+
+      <div class="container multimedia__inner">
+        <div class="multimedia__content">
+          <h2 class="multimedia__title">Crafted in the Dark. Lit by Gold.</h2>
+          <p class="multimedia__text">
+            Deep tones, sharp silhouettes, precise reflections — luxury that feels modern and calm.
+          </p>
+          <a href="#catalog" class="btn btn--gold">Explore Pieces</a>
+        </div>
+
+        <div class="multimedia__frame" aria-hidden="true">
+          <!-- декоративне “вікно” -->
+          <div class="multimedia__shine"></div>
+          <div class="multimedia__border"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         CONTACTS (form, fieldset, label, inputs)
+    ========================== -->
+    <section class="section" id="contacts">
+      <div class="container contact">
+        <div class="contact__info">
+          <h2 class="section__title">Contacts</h2>
+          <p class="section__desc">
+            Tell us what you’re looking for — we’ll get back with a premium proposal.
+          </p>
+
+          <div class="contact__details">
+            <p><span class="muted">Email:</span> hello@idjewelry.com</p>
+            <p><span class="muted">Phone:</span> +380 00 000 00 00</p>
+            <p><span class="muted">Studio:</span> Kyiv, UA</p>
+          </div>
+        </div>
+
+        <form class="form" action="#" method="post">
+          <fieldset class="form__fieldset">
+            <legend class="form__legend">Request a Consultation</legend>
+
+            <div class="form__row">
+              <label for="name" class="form__label">Full Name</label>
+              <input id="name" name="name" type="text" class="form__input" placeholder="Your name" required />
+            </div>
+
+            <div class="form__row form__row--two">
+              <div class="form__col">
+                <label for="email" class="form__label">Email</label>
+                <input id="email" name="email" type="email" class="form__input" placeholder="name@email.com" required />
+              </div>
+              <div class="form__col">
+                <label for="phone" class="form__label">Phone</label>
+                <input id="phone" name="phone" type="tel" class="form__input" placeholder="+380..." />
+              </div>
+            </div>
+
+            <div class="form__row form__row--two">
+              <div class="form__col">
+                <label for="date" class="form__label">Preferred Date</label>
+                <input id="date" name="date" type="date" class="form__input" />
+              </div>
+              <div class="form__col">
+                <label for="file" class="form__label">Reference File</label>
+                <input id="file" name="file" type="file" class="form__input form__input--file" />
+              </div>
+            </div>
+
+            <div class="form__row">
+              <label for="message" class="form__label">Message</label>
+              <textarea id="message" name="message" class="form__textarea" rows="5" placeholder="Describe your idea..." required></textarea>
+            </div>
+
+            <!-- checkbox -->
+            <div class="form__row form__row--inline">
+              <input id="consent" name="consent" type="checkbox" class="form__check" required />
+              <label for="consent" class="form__checklabel">
+                I agree to be contacted about this request
+              </label>
+            </div>
+
+            <!-- radio -->
+            <div class="form__row">
+              <p class="form__label">Request Type</p>
+              <div class="form__radios">
+                <label class="radio">
+                  <input type="radio" name="type" value="new" checked />
+                  <span>New piece</span>
+                </label>
+                <label class="radio">
+                  <input type="radio" name="type" value="restore" />
+                  <span>Restoration</span>
+                </label>
+                <label class="radio">
+                  <input type="radio" name="type" value="engrave" />
+                  <span>Engraving</span>
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn--gold btn--full">Send Request</button>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span id="year">2025</span> ID Jewelry. All rights reserved.</p>
+
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#catalog">Catalog</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Prices</a>
+        <a href="#contacts">Contacts</a>
+      </nav>
+
+      <div class="social" aria-label="Social links">
+        <!-- Текстові / SVG іконки дозволені -->
+        <a class="social__link" href="#" aria-label="Instagram">IG</a>
+        <a class="social__link" href="#" aria-label="Pinterest">PT</a>
+        <a class="social__link" href="#" aria-label="YouTube">YT</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Маленький скрипт тільки для року (НЕ обов’язково; можна прибрати) -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
